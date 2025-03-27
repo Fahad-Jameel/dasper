@@ -1,0 +1,198 @@
+{
+    "disasters": [
+      {
+        "id": "ds001",
+        "name": "Coastal Flood 2024",
+        "type": "Flood",
+        "date": "2024-08-15",
+        "location": {
+          "region": "Coastal Area",
+          "coordinates": {
+            "latitude": 33.7044,
+            "longitude": 73.1889
+          }
+        },
+        "status": "Active",
+        "affectedAreas": ["Sector A-1", "Sector B-3", "Sector C-2"]
+      },
+      {
+        "id": "ds002",
+        "name": "Northern Earthquake",
+        "type": "Earthquake",
+        "date": "2024-07-22",
+        "location": {
+          "region": "Northern Mountains",
+          "coordinates": {
+            "latitude": 34.1688,
+            "longitude": 73.2215
+          }
+        },
+        "status": "Under Assessment",
+        "affectedAreas": ["Village X", "Village Y", "Town Z"]
+      },
+      {
+        "id": "ds003",
+        "name": "Southern Cyclone",
+        "type": "Cyclone",
+        "date": "2024-09-05",
+        "location": {
+          "region": "Southern Coast",
+          "coordinates": {
+            "latitude": 24.8546,
+            "longitude": 67.0207
+          }
+        },
+        "status": "Completed",
+        "affectedAreas": ["District A", "District B", "District C"]
+      }
+    ],
+    "assessments": [
+      {
+        "id": "as001",
+        "disasterId": "ds001",
+        "date": "2024-08-17",
+        "type": "Initial",
+        "buildingCount": 156,
+        "regionCovered": "Sector A-1",
+        "damageSummary": {
+          "minor": 68,
+          "moderate": 53,
+          "severe": 27,
+          "destroyed": 8
+        },
+        "estimatedCost": 4580000,
+        "currency": "PKR",
+        "completionRate": 78
+      },
+      {
+        "id": "as002",
+        "disasterId": "ds001",
+        "date": "2024-08-18",
+        "type": "Initial",
+        "buildingCount": 132,
+        "regionCovered": "Sector B-3",
+        "damageSummary": {
+          "minor": 45,
+          "moderate": 62,
+          "severe": 18,
+          "destroyed": 7
+        },
+        "estimatedCost": 3950000,
+        "currency": "PKR",
+        "completionRate": 65
+      },
+      {
+        "id": "as003",
+        "disasterId": "ds002",
+        "date": "2024-07-24",
+        "type": "Comprehensive",
+        "buildingCount": 203,
+        "regionCovered": "Village X",
+        "damageSummary": {
+          "minor": 37,
+          "moderate": 85,
+          "severe": 65,
+          "destroyed": 16
+        },
+        "estimatedCost": 7920000,
+        "currency": "PKR",
+        "completionRate": 92
+      }
+    ],
+    "buildings": [
+      {
+        "id": "bld001",
+        "assessmentId": "as001",
+        "address": "15-A, Main Street, Sector A-1",
+        "type": "Residential",
+        "stories": 2,
+        "constructionType": "Concrete",
+        "constructionYear": 2008,
+        "dimensions": {
+          "length": 12.5,
+          "width": 9.8,
+          "height": 6.2
+        },
+        "damageLevel": "Moderate",
+        "damagePercentage": 45,
+        "estimatedRepairCost": 380000,
+        "currency": "PKR",
+        "images": [
+          "building001_front.jpg",
+          "building001_damage1.jpg",
+          "building001_damage2.jpg"
+        ]
+      },
+      {
+        "id": "bld002",
+        "assessmentId": "as001",
+        "address": "22-B, Cross Street, Sector A-1",
+        "type": "Commercial",
+        "stories": 1,
+        "constructionType": "Brick",
+        "constructionYear": 2015,
+        "dimensions": {
+          "length": 18.2,
+          "width": 12.5,
+          "height": 4.5
+        },
+        "damageLevel": "Severe",
+        "damagePercentage": 72,
+        "estimatedRepairCost": 620000,
+        "currency": "PKR",
+        "images": [
+          "building002_front.jpg",
+          "building002_damage1.jpg",
+          "building002_damage2.jpg"
+        ]
+      },
+      {
+        "id": "bld003",
+        "assessmentId": "as002",
+        "address": "5-C, Circle Road, Sector B-3",
+        "type": "Residential",
+        "stories": 3,
+        "constructionType": "Concrete",
+        "constructionYear": 2010,
+        "dimensions": {
+          "length": 15.0,
+          "width": 10.5,
+          "height": 9.0
+        },
+        "damageLevel": "Minor",
+        "damagePercentage": 25,
+        "estimatedRepairCost": 180000,
+        "currency": "PKR",
+        "images": [
+          "building003_front.jpg",
+          "building003_damage1.jpg"
+        ]
+      }
+    ],
+    "users": [
+      {
+        "id": "usr001",
+        "name": "Ahmed Khan",
+        "email": "ahmed.khan@example.com",
+        "role": "Administrator",
+        "phone": "+92-300-1234567",
+        "organization": "NDMA"
+      },
+      {
+        "id": "usr002",
+        "name": "Sara Ali",
+        "email": "sara.ali@example.com",
+        "role": "Field Agent",
+        "phone": "+92-321-9876543",
+        "organization": "Red Crescent"
+      },
+      {
+        "id": "usr003",
+        "name": "Imran Ahmad",
+        "email": "imran.ahmad@example.com",
+        "role": "Analyst",
+        "phone": "+92-333-5556667",
+        "organization": "NDMA"
+      }
+    ]
+  }
